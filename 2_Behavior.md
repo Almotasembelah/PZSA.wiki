@@ -17,7 +17,7 @@ The system follows a structured pipeline from video upload to violation detectio
    The user selects and uploads a video file for analysis.
 
 3. **Define ROIs**  
-   Regions of interest are defined to focus detection on specific areas.
+   Regions of interest are defined.
 
 4. **Start Processing**  
    The system begins processing the uploaded video.
@@ -42,3 +42,6 @@ The system follows a structured pipeline from video upload to violation detectio
 
 10. **End**  
     The process concludes when the user exits or stops the system.
+
+
+> Stages 5 to 8 are running asynchronously
