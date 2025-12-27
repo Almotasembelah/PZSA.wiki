@@ -3,7 +3,7 @@
 This document describes the structure and semantics of a violation record.
 The following visualization displays the data table representation of recorded violations.
 
-![Violation Data Table](/assets/data.svg)
+![Violation Data Table](assets/data.svg)
 
 ---
 

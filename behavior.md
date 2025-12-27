@@ -4,7 +4,7 @@ This document outlines the behavior of a video analysis system designed to detec
 
 ## System Flowchart
 
-![Video Analysis Flowchart](/assets/behavior.svg)
+![Video Analysis Flowchart](assets/behavior.svg)
 
 ## Flow Overview
 
