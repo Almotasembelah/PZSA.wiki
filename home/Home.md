@@ -9,6 +9,6 @@ Use the links below to navigate to the detailed specifications.
 
 ## Specifications
 
-### 🔹 [Data Specification](specifications/data.md)
+### 🔹 [Data Specification](/specifications/data.md)
 
-### 🔹 [System Behavior](specifications/behavior.md)
+### 🔹 [System Behavior](/specifications/behavior.md)
